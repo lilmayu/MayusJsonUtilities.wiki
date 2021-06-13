@@ -1,5 +1,5 @@
 ## JsonUtil class
-
+- Everything returns [MayuJson](mayujsonurl) if nothing is thrown.
 ### Creating JSON files
 You can create JSON file using #createOrLoadJsonFromFile() method. 
 ```java
@@ -11,7 +11,7 @@ JsonUtil.createOrLoadJsonFromFile("baz/folder/foo.json"); // Automatically creat
 JsonUtil.createOrLoadJsonFromFile(Paths.get("../nonExistingFolder/baz.json")); // With path
 JsonUtil.createOrLoadJsonFromFile(new File("./data.json")); // With file
 ```
-This method can throw IOException if something bad occurred. If nothing is thrown, it returns [MayuJson](mayujsonurl).
+This method can throw IOException if something bad occurred.
 
 ### Loading JSON files
 You can load JSON file using #loadJson()
