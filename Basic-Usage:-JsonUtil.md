@@ -1,4 +1,4 @@
-## Basic usage: `JsonUtil`
+## JsonUtil class
 
 ### Creating JSON files
 You can create JSON file using #createOrLoadJsonFromFile() method. 
