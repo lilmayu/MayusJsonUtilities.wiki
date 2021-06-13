@@ -1,5 +1,5 @@
 ## JsonUtil class
-- Everything returns [MayuJson](mayujsonurl) if nothing is thrown.
+- Everything returns [MayuJson](Basic-Usage:-MayuJson) if nothing is thrown.
 ### Creating JSON files
 You can create JSON file using #createOrLoadJsonFromFile() method. 
 ```java
